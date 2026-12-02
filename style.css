@@ -2,13 +2,13 @@
 
 @font-face {
     font-family: "Booter - Zero Zero";
-    src: url(BOOTERZZ.ttf);
+    src: url(./fonts/BOOTERZZ.ttf);
     font-weight: normal;
     font-style: normal;
 }
 @font-face {
     font-family: "Metal Mania";
-    src: url(MetalMania-Regular.ttf);
+    src: url(./fonts/MetalMania-Regular.ttf);
     font-weight: normal;
     font-style: normal;
 }

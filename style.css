@@ -28,6 +28,24 @@ html, body {
 .nav li{
     display: inline;
 }
+
+
+.hewa {
+    display: flex;
+    justify-content:center;
+    gap: 30px;
+}
+
+.tint{
+    background: red;
+    display: inline-block;
+    align-self: center;
+}
+.tint img{
+    display:block;
+    mix-blend-mode: multiply;
+}
+
 .nav a{
     display: inline-block;
     padding: .5em;
